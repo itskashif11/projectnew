@@ -2,19 +2,18 @@
   "name": "premium-portfolio",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://itskashif11.github.io/portfolio",
+ "homepage": "https://itskashif11.github.io/projectnew",
   "dependencies": {
     "framer-motion": "^10.18.0",
     "lucide-react": "^1.7.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
+    "react-router-dom": "^7.13.2",
     "react-scripts": "^5.0.1"
   },
   "scripts": {
   "start": "react-scripts start",
   "build": "react-scripts build",
-  "test": "react-scripts test",
-  "eject": "react-scripts eject",
   "predeploy": "npm run build",
   "deploy": "gh-pages -d build"
 },
